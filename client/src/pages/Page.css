@@ -1,0 +1,55 @@
+.page-content {
+  min-height: calc(100vh - 220px);
+  background: #f4f6f9;
+  padding: 60px 20px;
+}
+
+.page-hero {
+  max-width: 800px;
+  margin: 0 auto 48px;
+  text-align: center;
+  padding-bottom: 40px;
+  border-bottom: 2px solid #C9A844;
+}
+
+.page-hero-icon {
+  font-size: 48px;
+  color: #C9A844;
+  margin-bottom: 16px;
+}
+
+.page-heading {
+  font-size: 36px;
+  font-weight: 800;
+  color: #0C2340;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.page-subheading {
+  font-size: 16px;
+  font-style: italic;
+  color: #4a6fa5;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.page-body {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.page-placeholder {
+  background: #0C2340;
+  color: #b8cce0;
+  border: 1px solid rgba(201, 168, 68, 0.4);
+  border-top: 4px solid #C9A844;
+  border-radius: 10px;
+  padding: 40px;
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(12, 35, 64, 0.12);
+}

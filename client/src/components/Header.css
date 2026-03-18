@@ -1,0 +1,235 @@
+.header {
+  background: linear-gradient(180deg, #0C2340 0%, #122d52 100%);
+  border-bottom: 3px solid #C9A844;
+}
+
+/* Hero section with saint image and title */
+.header-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  gap: 24px;
+}
+
+.header-saint {
+  flex: 0 0 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-saint-right {
+  flex: 0 0 140px;
+}
+
+.saint-image {
+  width: 130px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #C9A844;
+  box-shadow: 0 4px 24px rgba(201, 168, 68, 0.3);
+}
+
+.saint-placeholder {
+  width: 130px;
+  height: 160px;
+  border-radius: 8px;
+  border: 3px solid #C9A844;
+  background: linear-gradient(135deg, #0C2340, #1a3a6a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  color: #C9A844;
+  box-shadow: 0 4px 24px rgba(201, 168, 68, 0.3);
+}
+
+.saint-placeholder-right {
+  background: linear-gradient(135deg, #1a3a6a, #0C2340);
+  opacity: 0.4;
+}
+
+/* Center block */
+.header-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.header-crest {
+  font-size: 28px;
+  color: #C9A844;
+  letter-spacing: 8px;
+}
+
+.header-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(201, 168, 68, 0.3);
+}
+
+.header-motto {
+  font-size: 16px;
+  font-style: italic;
+  color: #C9A844;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+  border-top: 1px solid rgba(201, 168, 68, 0.3);
+  border-bottom: 1px solid rgba(201, 168, 68, 0.3);
+  padding: 8px 20px;
+}
+
+/* Navigation */
+.header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: #071a33;
+  border-top: 1px solid rgba(201, 168, 68, 0.2);
+  border-bottom: 1px solid rgba(201, 168, 68, 0.2);
+  padding: 0 40px;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  padding: 12px 20px;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.nav-link:hover {
+  color: #C9A844;
+  border-bottom-color: rgba(201, 168, 68, 0.4);
+}
+
+.nav-link.active {
+  color: #C9A844;
+  border-bottom-color: #C9A844;
+}
+
+/* Bottom bar */
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 40px 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.header-subtitle {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: #C9A844;
+  letter-spacing: 0.5px;
+}
+
+.login-btn {
+  padding: 8px 18px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.login-btn:hover {
+  color: #ffffff;
+  border-color: #C9A844;
+  background: rgba(201, 168, 68, 0.1);
+}
+
+.logout-btn {
+  padding: 8px 18px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.add-btn {
+  padding: 10px 24px;
+  background: linear-gradient(135deg, #C9A844, #a8872d);
+  color: #0C2340;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+}
+
+.add-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(201, 168, 68, 0.5);
+  background: linear-gradient(135deg, #d9b854, #C9A844);
+}
+
+.add-btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 700px) {
+  .header-hero {
+    padding: 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header-saint-right {
+    display: none;
+  }
+
+  .header-title {
+    font-size: 24px;
+  }
+
+  .header-bar {
+    padding: 12px 20px;
+    flex-direction: column;
+    gap: 12px;
+  }
+}

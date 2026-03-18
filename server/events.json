@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "year": 1776,
+    "title": "American Declaration of Independence",
+    "description": "The thirteen American colonies declared independence from Britain, founding the United States of America.",
+    "category": "Politics"
+  },
+  {
+    "id": 2,
+    "year": 1789,
+    "title": "French Revolution Begins",
+    "description": "The French Revolution began with the storming of the Bastille, overthrowing the monarchy and reshaping France.",
+    "category": "Politics"
+  },
+  {
+    "id": 3,
+    "year": 1865,
+    "title": "End of the American Civil War",
+    "description": "The Civil War ended with the surrender of Confederate forces, preserving the Union and ending slavery.",
+    "category": "War"
+  },
+  {
+    "id": 4,
+    "year": 1903,
+    "title": "First Powered Flight",
+    "description": "The Wright Brothers achieved the first sustained, controlled, powered heavier-than-air flight at Kitty Hawk, NC.",
+    "category": "Science"
+  },
+  {
+    "id": 5,
+    "year": 1945,
+    "title": "End of World War II",
+    "description": "World War II ended with the surrender of Nazi Germany and Imperial Japan, reshaping global politics.",
+    "category": "War"
+  },
+  {
+    "id": 6,
+    "year": 1969,
+    "title": "Moon Landing",
+    "description": "Apollo 11 landed on the Moon. Neil Armstrong became the first human to walk on the lunar surface.",
+    "category": "Science"
+  },
+  {
+    "id": 7,
+    "year": 1989,
+    "title": "Fall of the Berlin Wall",
+    "description": "The Berlin Wall fell, symbolizing the end of the Cold War and the reunification of Germany.",
+    "category": "Politics"
+  },
+  {
+    "id": 8,
+    "year": 2001,
+    "title": "September 11 Attacks",
+    "description": "Terrorist attacks on the United States killed nearly 3,000 people and fundamentally changed global security policy.",
+    "category": "Politics"
+  },
+  {
+    "id": 1773846147463,
+    "year": 1997,
+    "title": "Genesis of Daniel",
+    "description": "Daniel was born it is the event and the significance because of the gift that life is ",
+    "category": "Culture"
+  }
+]

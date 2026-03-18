@@ -1,0 +1,121 @@
+.login-modal {
+  background: #ffffff;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #dce3eb;
+  border-top: 4px solid #C9A844;
+  overflow: hidden;
+  animation: slideIn 0.2s ease;
+  box-shadow: 0 12px 48px rgba(12, 35, 64, 0.25);
+}
+
+.login-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 24px;
+  background: #0C2340;
+  border-bottom: 2px solid #C9A844;
+}
+
+.login-icon {
+  font-size: 22px;
+  color: #C9A844;
+}
+
+.login-header h2 {
+  flex: 1;
+  font-size: 20px;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.login-header .close-btn {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.5);
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.login-header .close-btn:hover {
+  color: #ffffff;
+  background: rgba(255,255,255,0.1);
+}
+
+.login-form {
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-form .form-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0C2340;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.login-form .form-group input {
+  background: #f4f6f9;
+  border: 1px solid #dce3eb;
+  border-radius: 8px;
+  color: #0C2340;
+  font-size: 14px;
+  padding: 10px 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.login-form .form-group input:focus {
+  border-color: #C9A844;
+  box-shadow: 0 0 0 3px rgba(201, 168, 68, 0.15);
+  background: #ffffff;
+}
+
+.login-error {
+  font-size: 13px;
+  color: #c0392b;
+  background: rgba(192, 57, 43, 0.08);
+  border: 1px solid rgba(192, 57, 43, 0.2);
+  border-radius: 6px;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.btn-login {
+  padding: 12px;
+  background: linear-gradient(135deg, #C9A844, #a8872d);
+  color: #0C2340;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.btn-login:hover:not(:disabled) {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(201, 168, 68, 0.4);
+}
+
+.btn-login:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
